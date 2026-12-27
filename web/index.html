@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulations that lie: can you spot the wrong physics?</title>
+<meta name="description" content="Two simulations run side by side. Both look right. One has a bug in its physics. Eight rounds to find the liar, by eye or by measurement.">
+<link rel="canonical" href="https://kursat6155.github.io/simulations-that-lie/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulations that lie">
+<meta property="og:description" content="Two simulations. Both look right. One has wrong physics. Can you catch the liar?">
+<meta property="og:url" content="https://kursat6155.github.io/simulations-that-lie/">
+<meta property="og:image" content="https://kursat6155.github.io/simulations-that-lie/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='10' cy='16' r='8' fill='%232d4fc4'/><circle cx='22' cy='16' r='8' fill='%23c4532d'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<main>
+  <section id="intro">
+    <h1>One of these simulations is lying</h1>
+    <p class="lead">Two simulations run side by side. Both look right. One has a bug in its physics.</p>
+    <div class="pair teaser" aria-hidden="true"><canvas id="teaser-a" class="view"></canvas><canvas id="teaser-b" class="view"></canvas></div>
+    <p>Trust your eyes, or switch on the instrument and compare with theory. Eight rounds, a few minutes. Everything is computed in your browser.</p>
+    <button id="start" class="main">Find the first liar</button>
+    <noscript><p>The simulations need JavaScript.</p></noscript>
+  </section>
+
+  <section id="game" hidden>
+    <p id="progress"></p>
+    <h2 id="title" tabindex="-1"></h2>
+    <p id="before"></p>
+    <div id="meter" hidden>
+      <strong id="meter-name"></strong>
+      <span id="meter-expected"></span>
+    </div>
+    <div class="pair">
+      <div class="panel" id="panel-a">
+        <h3>A <span id="tag-a"></span></h3>
+        <canvas id="view-a" class="view" role="img" aria-label="Simulation A"></canvas>
+        <div id="meter-a" hidden><output id="value-a"></output><canvas id="chart-a" class="chart" role="img" aria-label="Instrument reading of A over time"></canvas></div>
+        <button id="pick-a" class="pick">A is lying</button>
+      </div>
+      <div class="panel" id="panel-b">
+        <h3>B <span id="tag-b"></span></h3>
+        <canvas id="view-b" class="view" role="img" aria-label="Simulation B"></canvas>
+        <div id="meter-b" hidden><output id="value-b"></output><canvas id="chart-b" class="chart" role="img" aria-label="Instrument reading of B over time"></canvas></div>
+        <button id="pick-b" class="pick">B is lying</button>
+      </div>
+    </div>
+    <div class="tools">
+      <button id="measure">Switch on the instrument</button>
+      <button id="pause">Pause</button>
+    </div>
+    <div id="verdict" hidden>
+      <h3 id="verdict-title" tabindex="-1"></h3>
+      <p><strong id="lie"></strong> <span id="why"></span></p>
+      <dl>
+        <div><dt>Lying</dt><dd><code id="wrong"></code></dd></div>
+        <div><dt>Honest</dt><dd><code id="right"></code></dd></div>
+      </dl>
+      <p class="links"><a id="fix">Fix it yourself in Python</a><a id="live"></a></p>
+      <button id="next" class="main"></button>
+    </div>
+  </section>
+
+  <section id="end" hidden>
+    <h2 id="score" tabindex="-1"></h2>
+    <p id="score-detail"></p>
+    <p>None of these bugs crashes and none gives a warning. What exposes them is one number that theory already knows: a conserved quantity, an exact solution or a scaling law. Before you trust a simulation, ask what it should reproduce.</p>
+    <p class="row"><button id="copy" class="main">Copy my result</button><button id="again">Play again</button></p>
+    <textarea id="share-text" rows="3" aria-label="Your result" hidden></textarea>
+    <h3>Keep going</h3>
+    <ul>
+      <li><a href="https://github.com/Kursat6155/simulations-that-lie">Repair the eight simulations in Python</a>. Each bug is one or two lines, and a checker tells you when the physics is right.</li>
+      <li><a href="https://eigenarium.com/en/">Explore 48 live simulations on Eigenarium</a>, each checked against exact or published results.</li>
+      <li><a href="https://kursat6155.github.io/grid-operator-sim/">Keep a power grid alive</a>, a game on real grid physics.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <a href="https://github.com/Kursat6155/simulations-that-lie">Source on GitHub</a>
+  <a href="https://eigenarium.com/en/">Eigenarium</a>
+  <a href="https://github.com/Kursat6155">Kürşat Deniz</a>
+</footer>
+</body>
+</html>
