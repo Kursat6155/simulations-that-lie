@@ -69,6 +69,7 @@ Has a simulation ever fooled you? [Propose it](https://github.com/Kursat6155/sim
 
 ## Related projects
 
+- [balance-the-shortest-pole](https://github.com/Kursat6155/balance-the-shortest-pole): balance a shrinking pole and compare with the proven limit for your reaction time
 - [draw-a-wind-tunnel](https://github.com/Kursat6155/draw-a-wind-tunnel): draw a shape, measure its drag and beat the record; the flow solver is compared with a published benchmark
 - [lightest-bridge](https://github.com/Kursat6155/lightest-bridge): draw a truss and compare it with the proven lightest design
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
