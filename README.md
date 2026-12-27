@@ -75,6 +75,7 @@ Has a simulation ever fooled you? [Propose it](https://github.com/Kursat6155/sim
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
 - [pde-lab](https://github.com/Kursat6155/pde-lab): tested solvers for the wave and heat equations, checked against measurements
 - [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week): one short engineering problem every week
+- [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 
 ## Citation and author
 
