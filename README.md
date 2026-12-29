@@ -1,6 +1,6 @@
-# Simulations that lie
+# Simulations That Lie: Find the Bug in the Physics
 
-Two simulations run side by side. Both look right. **One has a bug in its physics. Can you tell which?**
+A browser game with pairs of simulations, one right and one wrong, plus eight physics bugs to find and fix in Python.
 
 ### [▶ Play in your browser](https://kursat6155.github.io/simulations-that-lie/)
 
@@ -9,6 +9,8 @@ Two simulations run side by side. Both look right. **One has a bug in its physic
 [![CI](https://github.com/Kursat6155/simulations-that-lie/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/simulations-that-lie/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+
+Two simulations run side by side. Both look right. **One has a bug in its physics. Can you tell which?**
 
 A wrong simulation rarely crashes. It draws smooth, convincing pictures. This project collects eight bugs of that kind, each one or two lines long, and shows the one number that exposes each of them.
 
@@ -76,6 +78,14 @@ Has a simulation ever fooled you? [Propose it](https://github.com/Kursat6155/sim
 - [pde-lab](https://github.com/Kursat6155/pde-lab): tested solvers for the wave and heat equations, checked against measurements
 - [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week): one short engineering problem every week
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
+
+## Related simulations
+
+- [Ising Model](https://eigenarium.com/en/sim/ising-model/): magnetic spins and a phase transition.
+- [Heat Equation](https://eigenarium.com/en/sim/heat-equation/): heat flow on a plate.
+- [Orbits](https://eigenarium.com/en/sim/orbits/): motion under gravity.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Citation and author
 
